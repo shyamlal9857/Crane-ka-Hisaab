@@ -1,0 +1,13 @@
+{
+  "name": "crane-ka-hisaab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vite": "*",
+    "react": "*",
+    "react-dom": "*"
+  }
+}
